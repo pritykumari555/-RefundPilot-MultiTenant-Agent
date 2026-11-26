@@ -1,0 +1,29 @@
+[project]
+name = "refundpilotmultitenantautonomoussupporrefund-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "pritykumari555", email = "pritykumari5946@example.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.165.0",
+    "langchain-core>=1.8.5",
+    "langchain-google-genai>=4.5.3",
+    "langchain-groq>=1.2.1",
+    "langchain-huggingface>=1.3.0",
+    "langchain-qdrant>=1.2.0",
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+    "qdrant-client>=1.15.1",
+    "sentence-transformers>=6.3.0",
+    "uvicorn[standard]>=0.54.0",
+]
+
+[project.scripts]
+refundpilotmultitenantautonomoussupporrefund-agent = "refundpilotmultitenantautonomoussupporrefund_agent:main"
+
+[build-system]
+requires = ["uv_build>=0.12.4,<0.13.0"]
+build-backend = "uv_build"
